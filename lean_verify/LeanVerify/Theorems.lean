@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms falco_peregrine_flash_loan_reentrancy_blocked
+#print axioms falco_peregrine_flash_loan_underpaid_rejected
+#print axioms falco_peregrine_flash_loan_zero_owner_rejected
+#print axioms falco_peregrine_flash_loan_mint_preserves_cap
+#print axioms falco_peregrine_flash_loan_mint_conserves_supply_diff
+end LeanVerify
